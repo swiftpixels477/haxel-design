@@ -27,36 +27,42 @@ Logo files, app icons, the brand guide, sub-brand lockups, and font files are in
 ## Folder map
 
 ```
-brand/                  Brand kit, including sub-brands, with its own folders
-customer-app-v2/        Customer food app, v2
+brand/                  Brand kit, with its own folders
+  logo/ app-icons/ sub-brands/ fonts/ licences/ brand-guide/ mockups/ source/
+customer-app-v2/        Customer food app, v2 (46 phone screens)
   boards/               Overview board, user-flow map, style guide
-  prototype/            Offline clickable prototype (screens and splash video)
+  prototype/            Offline clickable prototype
   svg/                  Screen SVGs with editable text, for Figma
-  png/                  Screen PNGs
-  splash/               Opening splash package
+  png/                  Screen PNGs at 3×
+  splash/               Opening splash (Lottie, MP4, GIF, key frames)
   fonts/                Archivo and Unbounded, for the SVGs
-rider-app/              Rider app (same boards / prototype / svg / png / splash layout)
-vendor-app/             Vendor app
-admin-web/              Super-admin web platform
+rider-app/              Rider app (42 phone screens)
+  boards/ prototype/ svg/ png/ splash/
+vendor-app/             Vendor app (26 screens, including a landscape tablet orders board)
+  boards/ prototype/ svg/ png/ splash/
+admin-web/              Super-admin web console (17 desktop frames, plus a 1024 tablet check)
+  boards/ prototype/ svg/ png/ splash/
 ```
 
-Each product folder may also include its own `README.md` and a `fonts/` folder when the export shipped typefaces with the SVGs.
+Each product folder also has its own `README.md`.
 
 ## Opening a prototype
 
-Each prototype is a single HTML file and works offline.
+Each prototype is a single HTML file and works offline. Open it in a browser (double-click the file, or serve that folder locally):
 
-1. Open `customer-app-v2/prototype/index.html` in a browser (double-click the file, or serve the folder locally).
-2. It starts on the launch screen. The opening splash plays from `prototype/splash-intro.mp4`, then the flow continues through `prototype/screens/{id}.jpg`.
-3. Use the sidebar to jump to a screen. **Show hotspots** (or H) shows the tap areas. The back button (or ←) goes back.
+- `customer-app-v2/prototype/index.html` — 46 screens
+- `rider-app/prototype/index.html` — 42 screens
+- `vendor-app/prototype/index.html` — 26 screens
+- `admin-web/prototype/index.html` — 17 screens
 
-The same steps apply to:
+Each file starts on its launch screen. The opening splash plays from `splash-intro.mp4` in the same `prototype/` folder, then the flow continues through `prototype/screens/{id}.jpg`. The sidebar jumps to any screen. **Show hotspots** (or H) shows the tap areas. The back button (or ←) goes back.
 
-- `rider-app/prototype/index.html`
-- `vendor-app/prototype/index.html`
-- `admin-web/prototype/index.html`
+The sibling `png/` and `splash/` folders hold the full-resolution screens and the splash package (Lottie, GIF, and frames) for implementation. The offline Lottie previews are:
 
-Each `index.html` resolves `screens/` and `splash-intro.mp4` relative to the `prototype/` folder. The sibling `png/` and `splash/` folders hold the full-resolution screens and the splash package (Lottie, GIF, and frames) for implementation.
+- `customer-app-v2/splash/lottie/preview.html`
+- `rider-app/splash/preview.html`
+- `vendor-app/splash/preview.html`
+- `admin-web/splash/preview.html`
 
 ## Font licences
 
