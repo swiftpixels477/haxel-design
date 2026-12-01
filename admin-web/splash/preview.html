@@ -1,0 +1,10 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Haxel Admin opening splash · Lottie preview</title>
+<style>body{margin:0;background:#0B1030;display:flex;flex-direction:column;align-items:center;gap:14px;padding:24px;font:14px Arial;color:#C9CEFF}#a{width:720px;height:450px;border-radius:12px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.4)}button{border:0;border-radius:10px;padding:8px 14px;font-weight:700;cursor:pointer}</style>
+<script src="lottie.min.js"></script></head><body><div id="a"></div><div><button id="r">Replay intro</button> <label><input type="checkbox" id="rm"> Reduce Motion (show end frame)</label></div>
+<div>Plays frames 0–195 once (3.25s), then loops 195–315 (2s). Rendered with lottie-web 5.13 (SVG renderer). Verified with no player errors; frame 0 matches the launch screen.</div>
+<script>
+fetch('haxel-admin-splash.json').then(r=>r.json()).then(d=>{const a=lottie.loadAnimation({container:document.getElementById('a'),renderer:'svg',loop:false,autoplay:false,animationData:d});
+function start(){if(document.getElementById('rm').checked){a.goToAndStop(194,true);return}a.playSegments([[0,195]],true)}
+a.addEventListener('DOMLoaded',start);a.addEventListener('complete',()=>{if(!document.getElementById('rm').checked)a.playSegments([[195,315]],true)});
+a.loop=false;document.getElementById('r').onclick=start;document.getElementById('rm').onchange=start});
+</script></body></html>

@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="900" viewBox="0 0 1440 900">
+<defs>
+<clipPath id="clip1"><rect x="0" y="0" width="1440" height="900" /></clipPath>
+<clipPath id="clip2"><rect x="240" y="64" width="1200" height="836" /></clipPath>
+<clipPath id="clip3"><rect x="1035" y="126.55" width="362" height="280" rx="14" /></clipPath>
+</defs>
+<g id="scr-1" clip-path="url(#clip1)">
+<rect x="0" y="0" width="1440" height="900" fill="#f5f6fa"/>
+<g id="side-3">
+<rect x="0" y="0" width="240" height="900" fill="#0b1030"/>
+<g transform="translate(16.24, 24.98) scale(0.02 0.02)"><path xmlns="http://www.w3.org/2000/svg" d="M402.00 252.00L402.00 91.59Q333.19 108.10 273.59 146.25Q213.99 184.39 170.18 239.96Q126.37 295.53 103.19 362.38Q80.00 429.24 80.00 500.00Q80.00 570.76 103.19 637.62Q126.37 704.47 170.18 760.04Q213.99 815.61 273.59 853.75Q333.19 891.90 402.00 908.41L402.00 748.00Q402.00 728.51 409.46 710.50Q416.92 692.49 430.70 678.70Q444.49 664.92 462.50 657.46Q480.51 650.00 500.00 650.00Q519.49 650.00 537.50 657.46Q555.51 664.92 569.30 678.70Q583.08 692.49 590.54 710.50Q598.00 728.51 598.00 748.00L598.00 908.41Q666.81 891.90 726.41 853.75Q786.01 815.61 829.82 760.04Q873.63 704.47 896.81 637.62Q920.00 570.76 920.00 500.00Q920.00 429.24 896.81 362.38Q873.63 295.53 829.82 239.96Q786.01 184.39 726.41 146.25Q666.81 108.10 598.00 91.59L598.00 252.00Q598.00 271.49 590.54 289.50Q583.08 307.51 569.30 321.30Q555.51 335.08 537.50 342.54Q519.49 350.00 500.00 350.00Q480.51 350.00 462.50 342.54Q444.49 335.08 430.70 321.30Q416.92 307.51 409.46 289.50Q402.00 271.49 402.00 252.00ZM500.00 570.00Q486.08 570.00 473.21 564.67Q460.35 559.34 450.50 549.50Q440.66 539.65 435.33 526.79Q430.00 513.92 430.00 500.00Q430.00 486.08 435.33 473.21Q440.66 460.35 450.50 450.50Q460.35 440.66 473.21 435.33Q486.08 430.00 500.00 430.00Q513.92 430.00 526.79 435.33Q539.65 440.66 549.50 450.50Q559.34 460.35 564.67 473.21Q570.00 486.08 570.00 500.00Q570.00 513.92 564.67 526.79Q559.34 539.65 549.50 549.50Q539.65 559.34 526.79 564.67Q513.92 570.00 500.00 570.00Z" fill="#FFFFFF"/><path xmlns="http://www.w3.org/2000/svg" d="M1724.99 546.00L1724.99 777.20L1874.69 777.20L1874.69 222.80L1724.99 222.80L1724.99 424.55L1344.10 424.55L1344.10 222.80L1194.40 222.80L1194.40 777.20L1344.10 777.20L1344.10 546.00L1724.99 546.00ZM2184.57 672.29L2493.65 672.29L2545.70 777.20L2712.75 777.20L2422.63 222.80L2255.59 222.80L1965.48 777.20L2132.52 777.20L2184.57 672.29ZM3170.31 492.74L3433.39 777.20L3253.83 777.20L3080.33 590.38L2907.63 777.20L2728.48 777.20L2991.16 492.74L2741.39 222.80L2920.95 222.80L3080.33 396.30L3240.52 222.80L3420.07 222.80L3170.31 492.74ZM3531.43 222.80L3531.43 777.20L4098.34 777.20L4098.34 658.98L3685.17 658.98L3685.17 550.84L4071.71 550.84L4071.71 432.62L3685.17 432.62L3685.17 341.02L4092.69 341.02L4092.69 222.80L3531.43 222.80ZM4242.79 777.20L4242.79 222.80L4392.49 222.80L4392.49 655.75L4797.19 655.75L4797.19 777.20L4242.79 777.20ZM2440.79 564.16L2238.24 564.16L2339.92 359.99L2440.79 564.16Z" fill="#FFFFFF"/><path xmlns="http://www.w3.org/2000/svg" d="M5655.19 631.14L5731.45 777.20L5786.73 777.20L5496.62 222.80L5437.31 222.80L5147.19 777.20L5202.47 777.20L5278.73 631.14L5655.19 631.14ZM6489.82 594.22Q6500.91 552.86 6500.91 499.60Q6500.91 420.11 6476.50 366.85Q6452.09 313.59 6409.12 281.51Q6366.15 249.43 6307.64 236.12Q6249.13 222.80 6180.94 222.80L5895.67 222.80L5895.67 777.20L6181.75 777.20Q6227.35 777.20 6268.70 771.35Q6310.06 765.50 6345.37 752.59Q6380.67 739.68 6409.52 718.29Q6438.37 696.90 6458.55 666.24Q6478.72 635.57 6489.82 594.22ZM7352.69 777.20L7352.69 305.52L7048.05 777.20L7003.26 777.20L6698.22 303.50L6698.22 777.20L6647.79 777.20L6647.79 222.80L6701.85 222.80L7027.07 725.15L7348.65 222.80L7402.32 222.80L7402.32 777.20L7352.69 777.20ZM7589.14 777.20L7589.14 222.80L7639.57 222.80L7639.57 777.20L7589.14 777.20ZM8358.60 777.20L7876.83 288.97L7876.83 777.20L7826.39 777.20L7826.39 222.80L7882.07 222.80L8363.84 712.64L8363.84 222.80L8413.47 222.80L8413.47 777.20L8358.60 777.20ZM6439.99 419.70Q6448.86 454.41 6448.86 499.60Q6448.86 567.38 6429.09 611.97Q6409.32 656.56 6374.02 682.98Q6338.71 709.41 6289.48 720.11Q6240.26 730.80 6180.94 730.80L5946.11 730.80L5946.11 268.80L6180.94 268.80Q6220.49 268.80 6255.59 273.24Q6290.69 277.68 6320.55 288.37Q6350.41 299.06 6374.22 316.41Q6398.02 333.76 6414.57 359.38Q6431.11 385.00 6439.99 419.70ZM5303.35 584.73L5467.16 271.62L5630.58 584.73L5303.35 584.73Z" fill="#FFFFFF"/></g>
+<text x="22" y="82" font-family="Archivo" font-size="11" font-weight="700" fill="#ffffff" fill-opacity="0.4" letter-spacing="0.88">OPERATIONS</text>
+<g transform="translate(22, 104.75) scale(0.75 0.75)" fill="none" stroke="rgba(255,255,255,.78)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect xmlns="http://www.w3.org/2000/svg" width="7" height="9" x="3" y="3" rx="1"/><rect xmlns="http://www.w3.org/2000/svg" width="7" height="5" x="14" y="3" rx="1"/><rect xmlns="http://www.w3.org/2000/svg" width="7" height="9" x="14" y="12" rx="1"/><rect xmlns="http://www.w3.org/2000/svg" width="7" height="5" x="3" y="16" rx="1"/></g>
+<text x="50" y="117.97" font-family="Archivo" font-size="13.5" font-weight="620" fill="#ffffff" fill-opacity="0.78">Overview</text>
+<g transform="translate(22, 144.75) scale(0.75 0.75)" fill="none" stroke="rgba(255,255,255,.78)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect xmlns="http://www.w3.org/2000/svg" width="8" height="4" x="8" y="2" rx="1" ry="1"/><path xmlns="http://www.w3.org/2000/svg" d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path xmlns="http://www.w3.org/2000/svg" d="M12 11h4"/><path xmlns="http://www.w3.org/2000/svg" d="M12 16h4"/><path xmlns="http://www.w3.org/2000/svg" d="M8 11h.01"/><path xmlns="http://www.w3.org/2000/svg" d="M8 16h.01"/></g>
+<text x="50" y="157.97" font-family="Archivo" font-size="13.5" font-weight="620" fill="#ffffff" fill-opacity="0.78">Orders</text>
+<g transform="translate(22, 184.75) scale(0.75 0.75)" fill="none" stroke="rgba(255,255,255,.78)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path xmlns="http://www.w3.org/2000/svg" d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/><path xmlns="http://www.w3.org/2000/svg" d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/><path xmlns="http://www.w3.org/2000/svg" d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/></g>
+<text x="50" y="197.97" font-family="Archivo" font-size="13.5" font-weight="620" fill="#ffffff" fill-opacity="0.78">Vendors</text>
+<g transform="translate(22, 224.75) scale(0.75 0.75)" fill="none" stroke="rgba(255,255,255,.78)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path xmlns="http://www.w3.org/2000/svg" d="M12 17.5v-2.672a2 2 0 00-.586-1.414l-2.006-2.006a.5.5 0 01.053-.754l3.116-2.337a.5.5 0 01.716.123l1.113 1.67a2 2 0 001.664.89H17"/><circle xmlns="http://www.w3.org/2000/svg" cx="16" cy="5" r="1" fill="#ffffff"/><circle xmlns="http://www.w3.org/2000/svg" cx="18.5" cy="17.5" r="3.5"/><circle xmlns="http://www.w3.org/2000/svg" cx="5.5" cy="17.5" r="3.5"/></g>
+<text x="50" y="237.97" font-family="Archivo" font-size="13.5" font-weight="620" fill="#ffffff" fill-opacity="0.78">Riders</text>
+<g transform="translate(22, 264.75) scale(0.75 0.75)" fill="none" stroke="rgba(255,255,255,.78)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path xmlns="http://www.w3.org/2000/svg" d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path xmlns="http://www.w3.org/2000/svg" d="M16 3.128a4 4 0 0 1 0 7.744"/><path xmlns="http://www.w3.org/2000/svg" d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle xmlns="http://www.w3.org/2000/svg" cx="9" cy="7" r="4"/></g>
+<text x="50" y="277.97" font-family="Archivo" font-size="13.5" font-weight="620" fill="#ffffff" fill-opacity="0.78">Customers</text>
+<text x="22" y="319.75" font-family="Archivo" font-size="11" font-weight="700" fill="#ffffff" fill-opacity="0.4" letter-spacing="0.88">GROWTH &amp; FINANCE</text>
+<g transform="translate(22, 342.5) scale(0.75 0.75)" fill="none" stroke="rgba(255,255,255,.78)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path xmlns="http://www.w3.org/2000/svg" d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path xmlns="http://www.w3.org/2000/svg" d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></g>
+<text x="50" y="355.72" font-family="Archivo" font-size="13.5" font-weight="620" fill="#ffffff" fill-opacity="0.78">Payments</text>
+<g transform="translate(22, 382.5) scale(0.75 0.75)" fill="none" stroke="rgba(255,255,255,.78)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path xmlns="http://www.w3.org/2000/svg" d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path xmlns="http://www.w3.org/2000/svg" d="m15 9-6 6"/><path xmlns="http://www.w3.org/2000/svg" d="M9 9h.01"/><path xmlns="http://www.w3.org/2000/svg" d="M15 15h.01"/></g>
+<text x="50" y="395.72" font-family="Archivo" font-size="13.5" font-weight="620" fill="#ffffff" fill-opacity="0.78">Promotions</text>
+<g id="sitem-14">
+<rect x="10" y="411.5" width="220" height="40" rx="10" fill="#ffffff" fill-opacity="0.12"/>
+<g transform="translate(22, 422.5) scale(0.75 0.75)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path xmlns="http://www.w3.org/2000/svg" d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path xmlns="http://www.w3.org/2000/svg" d="M15 5.764v15"/><path xmlns="http://www.w3.org/2000/svg" d="M9 3.236v15"/></g>
+<text x="50" y="435.72" font-family="Archivo" font-size="13.5" font-weight="700" fill="#ffffff">Zones</text>
+</g>
+<text x="22" y="477.5" font-family="Archivo" font-size="11" font-weight="700" fill="#ffffff" fill-opacity="0.4" letter-spacing="0.88">ADMIN</text>
+<g transform="translate(22, 500.25) scale(0.75 0.75)" fill="none" stroke="rgba(255,255,255,.78)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path xmlns="http://www.w3.org/2000/svg" d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path xmlns="http://www.w3.org/2000/svg" d="M21 16v2a4 4 0 0 1-4 4h-5"/></g>
+<text x="50" y="513.47" font-family="Archivo" font-size="13.5" font-weight="620" fill="#ffffff" fill-opacity="0.78">Support</text>
+<g transform="translate(22, 540.25) scale(0.75 0.75)" fill="none" stroke="rgba(255,255,255,.78)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path xmlns="http://www.w3.org/2000/svg" d="M3 3v16a2 2 0 0 0 2 2h16"/><path xmlns="http://www.w3.org/2000/svg" d="M18 17V9"/><path xmlns="http://www.w3.org/2000/svg" d="M13 17V5"/><path xmlns="http://www.w3.org/2000/svg" d="M8 17v-3"/></g>
+<text x="50" y="553.47" font-family="Archivo" font-size="13.5" font-weight="620" fill="#ffffff" fill-opacity="0.78">Reports</text>
+<g transform="translate(22, 580.25) scale(0.75 0.75)" fill="none" stroke="rgba(255,255,255,.78)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path xmlns="http://www.w3.org/2000/svg" d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"/><circle xmlns="http://www.w3.org/2000/svg" cx="12" cy="12" r="3"/></g>
+<text x="50" y="593.47" font-family="Archivo" font-size="13.5" font-weight="620" fill="#ffffff" fill-opacity="0.78">Settings</text>
+<g id="div-20">
+<rect x="0" y="829" width="240" height="1" fill="#ffffff" fill-opacity="0.08"/>
+<g id="av-22">
+<rect x="16" y="844" width="36" height="36" rx="18" fill="#ffffff" fill-opacity="0.12"/>
+<text x="25.3" y="865.3" font-family="Archivo" font-size="12" font-weight="700" fill="#ffffff">AA</text>
+</g>
+<text x="62" y="858.34" font-family="Archivo" font-size="13" font-weight="700" fill="#ffffff">Akosua Adjei</text>
+<text x="62" y="873.89" font-family="Archivo" font-size="11" font-weight="400" fill="#ffffff" fill-opacity="0.55">Super admin · example</text>
+</g>
+</g>
+<g id="col-26">
+<rect x="240" y="0" width="1200" height="900" fill="#f5f6fa"/>
+<g id="topb-27">
+<rect x="240" y="0" width="1200" height="64" fill="#ffffff" fill-opacity="0.86"/>
+<rect x="240" y="63" width="1200" height="1" fill="#e6e8f1"/>
+<text x="268" y="22.22" font-family="Archivo" font-size="13" font-weight="400" fill="#686d8a">Coverage and fee table · example</text>
+<text x="268" y="47.77" font-family="Archivo" font-size="20" font-weight="720" fill="#0b1030" letter-spacing="-0.3">Zones &amp; delivery fees</text>
+<g id="search-32">
+<rect x="1014.17" y="11.5" width="260" height="40" rx="12" fill="#ffffff"/>
+<rect x="1014.67" y="12" width="259" height="39" rx="11.5" stroke="#e1e3ee" fill="none" stroke-width="1"/>
+<g transform="translate(1027.17, 23.5) scale(0.67 0.67)" fill="none" stroke="#686D8A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path xmlns="http://www.w3.org/2000/svg" d="m21 21-4.34-4.34"/><circle xmlns="http://www.w3.org/2000/svg" cx="11" cy="11" r="8"/></g>
+<text x="1051.17" y="35.7" font-family="Archivo" font-size="14" font-weight="400" fill="#686d8a">Search orders, people…</text>
+</g>
+<g id="pill-34">
+<rect x="1286.17" y="18.5" width="93.83" height="26" rx="13" fill="#fff1eb"/>
+<text x="1296.17" y="35.16" font-family="Archivo" font-size="11.5" font-weight="680" fill="#c44512">Example data</text>
+</g>
+<g transform="translate(1392, 21.5) scale(0.83 0.83)" fill="none" stroke="#0B1030" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path xmlns="http://www.w3.org/2000/svg" d="M10.268 21a2 2 0 0 0 3.464 0"/><path xmlns="http://www.w3.org/2000/svg" d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></g>
+<g id="badge-36">
+<rect x="1396.8" y="15.5" width="21.2" height="20" rx="10" fill="#2b3bff"/>
+<rect x="1397.8" y="16.5" width="19.2" height="18" rx="9" stroke="#ffffff" fill="none" stroke-width="2"/>
+<text x="1403.8" y="29.17" font-family="Archivo" font-size="11.5" font-weight="800" fill="#ffffff">4</text>
+</g>
+</g>
+<g id="div-37" clip-path="url(#clip2)">
+<g id="card-41">
+<rect x="264" y="84" width="736" height="792" rx="20" fill="#ffffff"/>
+<rect x="264.5" y="84.5" width="735" height="791" rx="19.5" stroke="#e6e8f1" fill="none" stroke-width="1"/>
+<text x="275" y="107.34" font-family="Archivo" font-size="13" font-weight="700" fill="#0b1030">Delivery zones</text>
+<text x="275" y="122.89" font-family="Archivo" font-size="11" font-weight="400" fill="#686d8a">Accra coverage · fees are examples</text>
+<g id="abtn-46">
+<rect x="901.44" y="93" width="87.56" height="36" rx="10" fill="#2b3bff"/>
+<text x="915.44" y="115.22" font-family="Archivo" font-size="13.5" font-weight="680" fill="#ffffff">Add zone</text>
+</g>
+<g id="th-50">
+<rect x="275" y="171.17" width="162.42" height="1" fill="#e6e8f1"/>
+<text x="287" y="157" font-family="Archivo" font-size="11.5" font-weight="700" fill="#686d8a" letter-spacing="0.69">ZONE</text>
+</g>
+<g id="th-51">
+<rect x="437.42" y="171.17" width="108.7" height="1" fill="#e6e8f1"/>
+<text x="449.42" y="157" font-family="Archivo" font-size="11.5" font-weight="700" fill="#686d8a" letter-spacing="0.69">COVERAGE</text>
+</g>
+<g id="th-52">
+<rect x="546.13" y="171.17" width="98.09" height="1" fill="#e6e8f1"/>
+<text x="558.13" y="157" font-family="Archivo" font-size="11.5" font-weight="700" fill="#686d8a" letter-spacing="0.69">BASE FEE</text>
+</g>
+<g id="th-53">
+<rect x="644.22" y="171.17" width="120.5" height="1" fill="#e6e8f1"/>
+<text x="656.22" y="157" font-family="Archivo" font-size="11.5" font-weight="700" fill="#686d8a" letter-spacing="0.69">PER KM</text>
+</g>
+<g id="th-54">
+<rect x="764.72" y="171.17" width="128.19" height="1" fill="#e6e8f1"/>
+<text x="776.72" y="157" font-family="Archivo" font-size="11.5" font-weight="700" fill="#686d8a" letter-spacing="0.69">SURGE</text>
+</g>
+<g id="th-55">
+<rect x="892.91" y="171.17" width="96.09" height="1" fill="#e6e8f1"/>
+<text x="904.91" y="157" font-family="Archivo" font-size="11.5" font-weight="700" fill="#686d8a" letter-spacing="0.69">STATUS</text>
+</g>
+<g id="tr-57">
+<rect x="275" y="172.17" width="714" height="49" fill="#edefff"/>
+<g id="t13-58">
+<rect x="275" y="220.17" width="162.42" height="1" fill="#f0f1f6"/>
+<text x="287" y="200.56" font-family="Archivo" font-size="13.5" font-weight="700" fill="#0b1030">East Legon</text>
+</g>
+<g id="td-59">
+<rect x="437.42" y="220.17" width="108.7" height="1" fill="#f0f1f6"/>
+<g id="pill-60">
+<rect x="449.42" y="183.67" width="62.53" height="26" rx="13" fill="#edefff"/>
+<text x="459.42" y="200.33" font-family="Archivo" font-size="11.5" font-weight="680" fill="#2b3bff">Primary</text>
+</g>
+</g>
+<g id="t13-61">
+<rect x="546.13" y="220.17" width="98.09" height="1" fill="#f0f1f6"/>
+<text x="558.13" y="200.56" font-family="Archivo" font-size="13.5" font-weight="600" fill="#0b1030">GH₵ 12</text>
+</g>
+<g id="t13-62">
+<rect x="644.22" y="220.17" width="120.5" height="1" fill="#f0f1f6"/>
+<text x="656.22" y="200.56" font-family="Archivo" font-size="13.5" font-weight="400" fill="#0b1030">GH₵ 2.50/km</text>
+</g>
+<g id="t13-63">
+<rect x="764.72" y="220.17" width="128.19" height="1" fill="#f0f1f6"/>
+<text x="776.72" y="200.56" font-family="Archivo" font-size="13.5" font-weight="400" fill="#686d8a">1.2× evenings</text>
+</g>
+<g id="td-64">
+<rect x="892.91" y="220.17" width="96.09" height="1" fill="#f0f1f6"/>
+<g id="pill-65">
+<rect x="904.91" y="183.67" width="54.64" height="26" rx="13" fill="#e6f6f0"/>
+<text x="914.91" y="200.33" font-family="Archivo" font-size="11.5" font-weight="680" fill="#0f7b5a">Active</text>
+</g>
+</g>
+</g>
+<g id="t13-67">
+<rect x="275" y="269.17" width="162.42" height="1" fill="#f0f1f6"/>
+<text x="287" y="249.56" font-family="Archivo" font-size="13.5" font-weight="700" fill="#0b1030">Osu</text>
+</g>
+<g id="td-68">
+<rect x="437.42" y="269.17" width="108.7" height="1" fill="#f0f1f6"/>
+<g id="pill-69">
+<rect x="449.42" y="232.67" width="62.53" height="26" rx="13" fill="#edefff"/>
+<text x="459.42" y="249.33" font-family="Archivo" font-size="11.5" font-weight="680" fill="#2b3bff">Primary</text>
+</g>
+</g>
+<g id="t13-70">
+<rect x="546.13" y="269.17" width="98.09" height="1" fill="#f0f1f6"/>
+<text x="558.13" y="249.56" font-family="Archivo" font-size="13.5" font-weight="600" fill="#0b1030">GH₵ 15</text>
+</g>
+<g id="t13-71">
+<rect x="644.22" y="269.17" width="120.5" height="1" fill="#f0f1f6"/>
+<text x="656.22" y="249.56" font-family="Archivo" font-size="13.5" font-weight="400" fill="#0b1030">GH₵ 3.00/km</text>
+</g>
+<g id="t13-72">
+<rect x="764.72" y="269.17" width="128.19" height="1" fill="#f0f1f6"/>
+<text x="776.72" y="249.56" font-family="Archivo" font-size="13.5" font-weight="400" fill="#686d8a">Off</text>
+</g>
+<g id="td-73">
+<rect x="892.91" y="269.17" width="96.09" height="1" fill="#f0f1f6"/>
+<g id="pill-74">
+<rect x="904.91" y="232.67" width="54.64" height="26" rx="13" fill="#e6f6f0"/>
+<text x="914.91" y="249.33" font-family="Archivo" font-size="11.5" font-weight="680" fill="#0f7b5a">Active</text>
+</g>
+</g>
+<g id="t13-76">
+<rect x="275" y="318.17" width="162.42" height="1" fill="#f0f1f6"/>
+<text x="287" y="298.56" font-family="Archivo" font-size="13.5" font-weight="700" fill="#0b1030">Spintex</text>
+</g>
+<g id="td-77">
+<rect x="437.42" y="318.17" width="108.7" height="1" fill="#f0f1f6"/>
+<g id="pill-78">
+<rect x="449.42" y="281.67" width="72.34" height="26" rx="13" fill="#edeff5"/>
+<text x="459.42" y="298.33" font-family="Archivo" font-size="11.5" font-weight="680" fill="#0b1030">Extended</text>
+</g>
+</g>
+<g id="t13-79">
+<rect x="546.13" y="318.17" width="98.09" height="1" fill="#f0f1f6"/>
+<text x="558.13" y="298.56" font-family="Archivo" font-size="13.5" font-weight="600" fill="#0b1030">GH₵ 18</text>
+</g>
+<g id="t13-80">
+<rect x="644.22" y="318.17" width="120.5" height="1" fill="#f0f1f6"/>
+<text x="656.22" y="298.56" font-family="Archivo" font-size="13.5" font-weight="400" fill="#0b1030">GH₵ 3.00/km</text>
+</g>
+<g id="t13-81">
+<rect x="764.72" y="318.17" width="128.19" height="1" fill="#f0f1f6"/>
+<text x="776.72" y="298.56" font-family="Archivo" font-size="13.5" font-weight="400" fill="#686d8a">Off</text>
+</g>
+<g id="td-82">
+<rect x="892.91" y="318.17" width="96.09" height="1" fill="#f0f1f6"/>
+<g id="pill-83">
+<rect x="904.91" y="281.67" width="54.64" height="26" rx="13" fill="#e6f6f0"/>
+<text x="914.91" y="298.33" font-family="Archivo" font-size="11.5" font-weight="680" fill="#0f7b5a">Active</text>
+</g>
+</g>
+<g id="t13-85">
+<rect x="275" y="367.17" width="162.42" height="1" fill="#f0f1f6"/>
+<text x="287" y="347.56" font-family="Archivo" font-size="13.5" font-weight="700" fill="#0b1030">Madina</text>
+</g>
+<g id="td-86">
+<rect x="437.42" y="367.17" width="108.7" height="1" fill="#f0f1f6"/>
+<g id="pill-87">
+<rect x="449.42" y="330.67" width="72.34" height="26" rx="13" fill="#edeff5"/>
+<text x="459.42" y="347.33" font-family="Archivo" font-size="11.5" font-weight="680" fill="#0b1030">Extended</text>
+</g>
+</g>
+<g id="t13-88">
+<rect x="546.13" y="367.17" width="98.09" height="1" fill="#f0f1f6"/>
+<text x="558.13" y="347.56" font-family="Archivo" font-size="13.5" font-weight="600" fill="#0b1030">GH₵ 18</text>
+</g>
+<g id="t13-89">
+<rect x="644.22" y="367.17" width="120.5" height="1" fill="#f0f1f6"/>
+<text x="656.22" y="347.56" font-family="Archivo" font-size="13.5" font-weight="400" fill="#0b1030">GH₵ 3.50/km</text>
+</g>
+<g id="t13-90">
+<rect x="764.72" y="367.17" width="128.19" height="1" fill="#f0f1f6"/>
+<text x="776.72" y="347.56" font-family="Archivo" font-size="13.5" font-weight="400" fill="#686d8a">Off</text>
+</g>
+<g id="td-91">
+<rect x="892.91" y="367.17" width="96.09" height="1" fill="#f0f1f6"/>
+<g id="pill-92">
+<rect x="904.91" y="330.67" width="54.64" height="26" rx="13" fill="#e6f6f0"/>
+<text x="914.91" y="347.33" font-family="Archivo" font-size="11.5" font-weight="680" fill="#0f7b5a">Active</text>
+</g>
+</g>
+<g id="t13-94">
+<rect x="275" y="416.17" width="162.42" height="1" fill="#f0f1f6"/>
+<text x="287" y="396.56" font-family="Archivo" font-size="13.5" font-weight="700" fill="#0b1030">Airport Residential</text>
+</g>
+<g id="td-95">
+<rect x="437.42" y="416.17" width="108.7" height="1" fill="#f0f1f6"/>
+<g id="pill-96">
+<rect x="449.42" y="379.67" width="62.53" height="26" rx="13" fill="#edefff"/>
+<text x="459.42" y="396.33" font-family="Archivo" font-size="11.5" font-weight="680" fill="#2b3bff">Primary</text>
+</g>
+</g>
+<g id="t13-97">
+<rect x="546.13" y="416.17" width="98.09" height="1" fill="#f0f1f6"/>
+<text x="558.13" y="396.56" font-family="Archivo" font-size="13.5" font-weight="600" fill="#0b1030">GH₵ 20</text>
+</g>
+<g id="t13-98">
+<rect x="644.22" y="416.17" width="120.5" height="1" fill="#f0f1f6"/>
+<text x="656.22" y="396.56" font-family="Archivo" font-size="13.5" font-weight="400" fill="#0b1030">GH₵ 3.00/km</text>
+</g>
+<g id="t13-99">
+<rect x="764.72" y="416.17" width="128.19" height="1" fill="#f0f1f6"/>
+<text x="776.72" y="396.56" font-family="Archivo" font-size="13.5" font-weight="400" fill="#686d8a">Off</text>
+</g>
+<g id="td-100">
+<rect x="892.91" y="416.17" width="96.09" height="1" fill="#f0f1f6"/>
+<g id="pill-101">
+<rect x="904.91" y="379.67" width="54.64" height="26" rx="13" fill="#e6f6f0"/>
+<text x="914.91" y="396.33" font-family="Archivo" font-size="11.5" font-weight="680" fill="#0f7b5a">Active</text>
+</g>
+</g>
+<g id="t13-103">
+<rect x="275" y="465.17" width="162.42" height="1" fill="#f0f1f6"/>
+<text x="287" y="445.56" font-family="Archivo" font-size="13.5" font-weight="700" fill="#0b1030">Labadi</text>
+</g>
+<g id="td-104">
+<rect x="437.42" y="465.17" width="108.7" height="1" fill="#f0f1f6"/>
+<g id="pill-105">
+<rect x="449.42" y="428.67" width="72.34" height="26" rx="13" fill="#edeff5"/>
+<text x="459.42" y="445.33" font-family="Archivo" font-size="11.5" font-weight="680" fill="#0b1030">Extended</text>
+</g>
+</g>
+<g id="t13-106">
+<rect x="546.13" y="465.17" width="98.09" height="1" fill="#f0f1f6"/>
+<text x="558.13" y="445.56" font-family="Archivo" font-size="13.5" font-weight="600" fill="#0b1030">GH₵ 16</text>
+</g>
+<g id="t13-107">
+<rect x="644.22" y="465.17" width="120.5" height="1" fill="#f0f1f6"/>
+<text x="656.22" y="445.56" font-family="Archivo" font-size="13.5" font-weight="400" fill="#0b1030">GH₵ 3.00/km</text>
+</g>
+<g id="t13-108">
+<rect x="764.72" y="465.17" width="128.19" height="1" fill="#f0f1f6"/>
+<text x="776.72" y="445.56" font-family="Archivo" font-size="13.5" font-weight="400" fill="#686d8a">1.1× weekends</text>
+</g>
+<g id="td-109">
+<rect x="892.91" y="465.17" width="96.09" height="1" fill="#f0f1f6"/>
+<g id="pill-110">
+<rect x="904.91" y="428.67" width="54.64" height="26" rx="13" fill="#e6f6f0"/>
+<text x="914.91" y="445.33" font-family="Archivo" font-size="11.5" font-weight="680" fill="#0f7b5a">Active</text>
+</g>
+</g>
+<g id="t13-112">
+<rect x="275" y="514.17" width="162.42" height="1" fill="#f0f1f6"/>
+<text x="287" y="494.56" font-family="Archivo" font-size="13.5" font-weight="700" fill="#0b1030">Tema (pilot)</text>
+</g>
+<g id="td-113">
+<rect x="437.42" y="514.17" width="108.7" height="1" fill="#f0f1f6"/>
+<g id="pill-114">
+<rect x="449.42" y="477.67" width="44.78" height="26" rx="13" fill="#f0f1f6"/>
+<text x="459.42" y="494.33" font-family="Archivo" font-size="11.5" font-weight="680" fill="#686d8a">Pilot</text>
+</g>
+</g>
+<g id="t13-115">
+<rect x="546.13" y="514.17" width="98.09" height="1" fill="#f0f1f6"/>
+<text x="558.13" y="494.56" font-family="Archivo" font-size="13.5" font-weight="600" fill="#0b1030">GH₵ 22</text>
+</g>
+<g id="t13-116">
+<rect x="644.22" y="514.17" width="120.5" height="1" fill="#f0f1f6"/>
+<text x="656.22" y="494.56" font-family="Archivo" font-size="13.5" font-weight="400" fill="#0b1030">GH₵ 4.00/km</text>
+</g>
+<g id="t13-117">
+<rect x="764.72" y="514.17" width="128.19" height="1" fill="#f0f1f6"/>
+<text x="776.72" y="494.56" font-family="Archivo" font-size="13.5" font-weight="400" fill="#686d8a">Off</text>
+</g>
+<g id="td-118">
+<rect x="892.91" y="514.17" width="96.09" height="1" fill="#f0f1f6"/>
+<g id="pill-119">
+<rect x="904.91" y="477.67" width="61.14" height="26" rx="13" fill="#f0f1f6"/>
+<text x="914.91" y="494.33" font-family="Archivo" font-size="11.5" font-weight="680" fill="#686d8a">Paused</text>
+</g>
+</g>
+</g>
+<g id="card-121">
+<rect x="1016" y="84" width="400" height="339.55" rx="20" fill="#ffffff"/>
+<rect x="1016.5" y="84.5" width="399" height="338.55" rx="19.5" stroke="#e6e8f1" fill="none" stroke-width="1"/>
+<text x="1035" y="113" font-family="Archivo" font-size="13" font-weight="700" fill="#0b1030">Coverage map · stylised</text>
+<g id="rel-123" clip-path="url(#clip3)">
+<rect x="1035" y="126.55" width="362" height="280" rx="14" fill="#eef0f6"/>
+<g transform="translate(1056.64, 38.53) scale(1.08 1.1)"><rect xmlns="http://www.w3.org/2000/svg" x="-800" y="-800" width="3000" height="3000" fill="#EEF0F6"/><path xmlns="http://www.w3.org/2000/svg" d="M-60 720 C 40 690, 90 760, 60 820 L -60 860 Z" fill="#CFDDF3"/><path xmlns="http://www.w3.org/2000/svg" d="M300 -60 C 360 40, 470 10, 480 -60 Z" fill="#CFDDF3"/><rect xmlns="http://www.w3.org/2000/svg" x="262" y="170" width="70" height="60" rx="10" fill="#E5E8F0"/><rect xmlns="http://www.w3.org/2000/svg" x="-45" y="-50" width="16" height="13" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="-42" y="5" width="16" height="20" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="-47" y="60" width="22" height="13" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="-50" y="234" width="19" height="12" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="-42" y="286" width="18" height="20" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="-47" y="457" width="27" height="13" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="-50" y="511" width="24" height="18" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="-43" y="625" width="28" height="14" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="3" y="-51" width="18" height="24" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="9" y="235" width="17" height="16" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="9" y="285" width="27" height="16" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="9" y="508" width="20" height="14" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="5" y="570" width="29" height="19" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="3" y="622" width="24" height="16" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="8" y="791" width="18" height="14" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="57" y="-49" width="29" height="21" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="56" y="8" width="18" height="18" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="62" y="172" width="29" height="24" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="62" y="234" width="22" height="13" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="61" y="290" width="17" height="15" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="61" y="342" width="25" height="12" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="59" y="625" width="17" height="19" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="61" y="683" width="17" height="14" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="61" y="790" width="19" height="20" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="106" y="12" width="26" height="13" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="110" y="68" width="18" height="17" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="109" y="124" width="24" height="17" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="112" y="231" width="23" height="17" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="113" y="344" width="25" height="17" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="111" y="453" width="19" height="19" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="109" y="513" width="25" height="21" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="112" y="793" width="27" height="18" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="159" y="6" width="18" height="12" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="163" y="174" width="18" height="12" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="158" y="229" width="30" height="14" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="161" y="340" width="20" height="20" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="161" y="401" width="22" height="14" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="166" y="566" width="24" height="20" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="158" y="678" width="23" height="21" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="159" y="740" width="26" height="20" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="166" y="796" width="28" height="13" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="218" y="-52" width="20" height="12" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="211" y="12" width="16" height="24" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="211" y="67" width="24" height="21" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="217" y="180" width="23" height="20" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="213" y="347" width="17" height="18" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="217" y="401" width="19" height="18" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="215" y="566" width="18" height="19" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="213" y="621" width="23" height="14" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="218" y="738" width="19" height="17" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="269" y="4" width="24" height="21" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="263" y="173" width="16" height="24" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="268" y="288" width="24" height="20" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="269" y="345" width="16" height="24" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="265" y="565" width="17" height="19" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="263" y="790" width="18" height="15" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="318" y="-48" width="19" height="16" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="318" y="116" width="27" height="20" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="322" y="175" width="19" height="19" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="314" y="510" width="26" height="23" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="318" y="570" width="17" height="22" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="314" y="739" width="20" height="19" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="314" y="792" width="21" height="20" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="371" y="-49" width="30" height="16" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="369" y="9" width="21" height="18" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="367" y="67" width="26" height="15" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="372" y="284" width="26" height="15" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="373" y="454" width="25" height="22" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="369" y="733" width="18" height="22" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="371" y="789" width="23" height="20" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="421" y="11" width="23" height="24" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="419" y="124" width="27" height="19" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="421" y="231" width="26" height="19" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="425" y="290" width="30" height="22" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="422" y="510" width="16" height="19" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="422" y="683" width="28" height="13" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="426" y="735" width="17" height="19" rx="3" fill="#E2E5EF"/><rect xmlns="http://www.w3.org/2000/svg" x="418" y="792" width="29" height="20" rx="3" fill="#E2E5EF"/><path xmlns="http://www.w3.org/2000/svg" d="M-40 60 L460 130" stroke="#FFFFFF" stroke-width="9" fill="none" stroke-linecap="round"/><path xmlns="http://www.w3.org/2000/svg" d="M-40 190 L460 250" stroke="#FFFFFF" stroke-width="9" fill="none" stroke-linecap="round"/><path xmlns="http://www.w3.org/2000/svg" d="M-40 420 L460 470" stroke="#FFFFFF" stroke-width="9" fill="none" stroke-linecap="round"/><path xmlns="http://www.w3.org/2000/svg" d="M-40 560 L460 600" stroke="#FFFFFF" stroke-width="9" fill="none" stroke-linecap="round"/><path xmlns="http://www.w3.org/2000/svg" d="M-40 690 L460 720" stroke="#FFFFFF" stroke-width="9" fill="none" stroke-linecap="round"/><path xmlns="http://www.w3.org/2000/svg" d="M60 -40 L20 800" stroke="#FFFFFF" stroke-width="9" fill="none" stroke-linecap="round"/><path xmlns="http://www.w3.org/2000/svg" d="M130 -40 L150 800" stroke="#FFFFFF" stroke-width="9" fill="none" stroke-linecap="round"/><path xmlns="http://www.w3.org/2000/svg" d="M330 -40 L300 800" stroke="#FFFFFF" stroke-width="9" fill="none" stroke-linecap="round"/><path xmlns="http://www.w3.org/2000/svg" d="M400 -40 L430 800" stroke="#FFFFFF" stroke-width="9" fill="none" stroke-linecap="round"/><path xmlns="http://www.w3.org/2000/svg" d="M-40 330 L120 340" stroke="#FFFFFF" stroke-width="9" fill="none" stroke-linecap="round"/><path xmlns="http://www.w3.org/2000/svg" d="M250 380 L460 360" stroke="#FFFFFF" stroke-width="9" fill="none" stroke-linecap="round"/><path xmlns="http://www.w3.org/2000/svg" d="M180 520 L300 640" stroke="#FFFFFF" stroke-width="9" fill="none" stroke-linecap="round"/><path xmlns="http://www.w3.org/2000/svg" d="M40 470 L120 560" stroke="#FFFFFF" stroke-width="9" fill="none" stroke-linecap="round"/><path xmlns="http://www.w3.org/2000/svg" d="M250 60 L350 160" stroke="#FFFFFF" stroke-width="9" fill="none" stroke-linecap="round"/><path xmlns="http://www.w3.org/2000/svg" d="M-40 300 C 100 270, 260 340, 460 290" stroke="#D8DCEA" stroke-width="19" fill="none"/><path xmlns="http://www.w3.org/2000/svg" d="M215 -40 C 205 180, 255 420, 235 800" stroke="#D8DCEA" stroke-width="19" fill="none"/><path xmlns="http://www.w3.org/2000/svg" d="M-40 640 C 120 600, 240 560, 460 520" stroke="#D8DCEA" stroke-width="19" fill="none"/><path xmlns="http://www.w3.org/2000/svg" d="M-40 300 C 100 270, 260 340, 460 290" stroke="#FFFFFF" stroke-width="15" fill="none"/><path xmlns="http://www.w3.org/2000/svg" d="M215 -40 C 205 180, 255 420, 235 800" stroke="#FFFFFF" stroke-width="15" fill="none"/><path xmlns="http://www.w3.org/2000/svg" d="M-40 640 C 120 600, 240 560, 460 520" stroke="#FFFFFF" stroke-width="15" fill="none"/><text xmlns="http://www.w3.org/2000/svg" x="28" y="292" transform="rotate(-4 28 292)" font-family="Archivo" font-size="10" font-weight="600" fill="#8A8FA8" letter-spacing=".04em">LAGOS AVENUE</text><text xmlns="http://www.w3.org/2000/svg" x="250" y="470" transform="rotate(87 250 470)" font-family="Archivo" font-size="10" font-weight="600" fill="#8A8FA8" letter-spacing=".04em">BOUNDARY ROAD</text><text xmlns="http://www.w3.org/2000/svg" x="300" y="545" transform="rotate(-10 300 545)" font-family="Archivo" font-size="10" font-weight="600" fill="#8A8FA8" letter-spacing=".04em">SPINTEX ROAD</text><text xmlns="http://www.w3.org/2000/svg" x="40" y="160" font-family="Archivo" font-size="11" font-weight="700" fill="#9DA1B8" letter-spacing=".12em">EAST LEGON</text><text xmlns="http://www.w3.org/2000/svg" x="268" y="390" font-family="Archivo" font-size="11" font-weight="700" fill="#9DA1B8" letter-spacing=".12em">SHIASHIE</text><ellipse xmlns="http://www.w3.org/2000/svg" cx="90" cy="240" rx="90" ry="70" fill="#2B3BFF" fill-opacity=".14" stroke="#2B3BFF" stroke-width="2"/><ellipse xmlns="http://www.w3.org/2000/svg" cx="280" cy="200" rx="70" ry="55" fill="#0F7B5A" fill-opacity=".12" stroke="#0F7B5A" stroke-width="2"/><ellipse xmlns="http://www.w3.org/2000/svg" cx="200" cy="430" rx="85" ry="60" fill="#FF6A3D" fill-opacity=".12" stroke="#FF6A3D" stroke-width="2"/><text xmlns="http://www.w3.org/2000/svg" x="50" y="235" font-family="Archivo" font-size="11" font-weight="700" fill="#2B3BFF">EAST LEGON</text></g>
+</g>
+</g>
+<g id="card-124">
+<rect x="1016" y="437.55" width="400" height="438.45" rx="20" fill="#ffffff"/>
+<rect x="1016.5" y="438.05" width="399" height="437.45" rx="19.5" stroke="#e6e8f1" fill="none" stroke-width="1"/>
+<text x="1035" y="466.55" font-family="Archivo" font-size="13" font-weight="700" fill="#0b1030">Edit · East Legon</text>
+<text x="1035" y="488.09" font-family="Archivo" font-size="13" font-weight="400" fill="#686d8a">Changes apply to new orders only.</text>
+<g id="row-127">
+<rect x="1035" y="505.64" width="362" height="1" fill="#f0f1f6"/>
+<text x="1035" y="526.64" font-family="Archivo" font-size="13" font-weight="400" fill="#686d8a">Base fee</text>
+<text x="1329.73" y="526.64" font-family="Archivo" font-size="13" font-weight="700" fill="#0b1030">GH₵ 12.00</text>
+</g>
+<text x="1035" y="560.19" font-family="Archivo" font-size="13" font-weight="400" fill="#686d8a">Per kilometre</text>
+<text x="1337.48" y="560.19" font-family="Archivo" font-size="13" font-weight="700" fill="#0b1030">GH₵ 2.50</text>
+<text x="1035" y="593.73" font-family="Archivo" font-size="13" font-weight="400" fill="#686d8a">Free delivery over</text>
+<text x="1349.2" y="593.73" font-family="Archivo" font-size="13" font-weight="700" fill="#0b1030">GH₵ 80</text>
+<g id="row-136">
+<rect x="1035" y="640.83" width="362" height="1" fill="#f0f1f6"/>
+<text x="1035" y="627.28" font-family="Archivo" font-size="13" font-weight="400" fill="#686d8a">Evening surge</text>
+<text x="1314.81" y="627.28" font-family="Archivo" font-size="13" font-weight="700" fill="#0b1030">1.2× · 5–8 pm</text>
+</g>
+<g id="abtn-140">
+<rect x="1035" y="655.83" width="67.33" height="36" rx="10" fill="#ffffff"/>
+<rect x="1035.5" y="656.33" width="66.33" height="35" rx="9.5" stroke="#e1e3ee" fill="none" stroke-width="1"/>
+<text x="1050" y="678.05" font-family="Archivo" font-size="13.5" font-weight="680" fill="#0b1030">Reset</text>
+</g>
+<g id="abtn-141">
+<rect x="1110.33" y="655.83" width="90.08" height="36" rx="10" fill="#2b3bff"/>
+<text x="1124.33" y="678.05" font-family="Archivo" font-size="13.5" font-weight="680" fill="#ffffff">Save fees</text>
+</g>
+</g>
+</g>
+</g>
+</g>
+</svg>
