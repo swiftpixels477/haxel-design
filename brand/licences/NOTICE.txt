@@ -1,0 +1,34 @@
+HAXEL BRAND KIT - NOTICE
+========================
+
+Logo artwork
+------------
+The Haxel logo artwork in this kit is owned by Haxel / Swift Node Solutions. All rights reserved. This covers:
+- the Axle icon,
+- the HAXEL wordmark as outlined artwork,
+- the horizontal and stacked lockups,
+- the app icons and favicons.
+
+The wordmark was set in Syncopate Bold (all caps, tracking 0) and converted to vector outlines. The logo files contain no font software.
+
+Syncopate
+---------
+Copyright (c) 2010 by Brian J. Bonislawsky DBA Astigmatic (AOETI). All rights reserved.
+
+Licensed under the Apache License, Version 2.0. The full text is in licences/Syncopate-Apache-2.0-LICENSE.txt and at https://www.apache.org/licenses/LICENSE-2.0.
+
+Source: the official Google Fonts files (github.com/google/fonts, apache/syncopate). The font files are included unmodified in fonts/syncopate.
+
+The Apache License covers the Syncopate font software only. It grants no trademark rights in the name "Syncopate" (section 6). It does not cover, or make any claim on, the Haxel logo artwork made with the font. Anyone who redistributes the Syncopate font files must include this licence and notice.
+
+Archivo and Unbounded (included in /fonts)
+------------------------------------------
+Archivo
+- Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+- Licence: SIL Open Font License 1.1. See licences/Archivo-OFL.txt.
+
+Unbounded
+- Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)
+- Licence: SIL Open Font License 1.1. See licences/Unbounded-OFL.txt.
+
+Both fonts are the official, unmodified Google Fonts files. They are free for commercial use, apps, the web and embedding, but may not be sold on their own.
