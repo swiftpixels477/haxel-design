@@ -64,9 +64,9 @@ window.addEventListener('hashchange',()=>{const id=location.hash.slice(1);if(id!
 sc.addEventListener('click',()=>{sc.classList.add('show');setTimeout(()=>{if(!tog)sc.classList.remove('show')},600)});
 let tog=false;document.getElementById('toggle').onclick=()=>{tog=!tog;sc.classList.toggle('show',tog)};
 document.getElementById('back').onclick=()=>{const p=hist.pop();if(p)show(p,'back')};
-document.getElementById('restart').onclick=()=>{hist=[];playSplash()};
+document.getElementById('restart').onclick=()=>{hist=[];show('a00','jump')};
 document.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')document.getElementById('back').click();if(e.key==='h'||e.key==='H')document.getElementById('toggle').click()});
-function playSplash(){const v=document.createElement('video');v.src='splash-intro.mp4';v.muted=true;v.playsInline=true;v.style.cssText='width:100%;height:100%;object-fit:cover;display:block;background:#0B1030';const l=document.createElement('div');l.className='layer';l.style.cssText='position:absolute;inset:0;background:#0B1030;z-index:9';l.appendChild(v);sc.appendChild(l);const done=()=>{l.remove();show('a00','jump')};v.onended=done;v.play().catch(done)}
-if(location.hash.slice(1)){show(location.hash.slice(1),'jump')}else{playSplash();}
+const start=location.hash.slice(1);
+show(by[start]?start:'a00','jump');
 
 </script></body></html>

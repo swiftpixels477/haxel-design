@@ -41,7 +41,7 @@ rider-app/              Rider app (42 phone screens)
 vendor-app/             Vendor app (26 screens, including a landscape tablet orders board)
   boards/ prototype/ svg/ png/ splash/
 admin-web/              Super-admin web console (17 desktop frames, plus a 1024 tablet check)
-  boards/ prototype/ svg/ png/ splash/
+  boards/ prototype/ svg/ png/
 ```
 
 Each product folder also has its own `README.md`.
@@ -55,14 +55,13 @@ Each prototype is a single HTML file and works offline. Open it in a browser (do
 - `vendor-app/prototype/index.html` — 26 screens
 - `admin-web/prototype/index.html` — 17 screens
 
-Each file starts on its launch screen. The opening splash plays from `splash-intro.mp4` in the same `prototype/` folder, then the flow continues through `prototype/screens/{id}.jpg`. The sidebar jumps to any screen. **Show hotspots** (or H) shows the tap areas. The back button (or ←) goes back.
+The customer, rider, and vendor prototypes start on their launch screen. The opening splash plays from `splash-intro.mp4` in that `prototype/` folder, then the flow continues through `prototype/screens/{id}.jpg`. The admin prototype opens straight on sign-in (`a00`) and has no splash. The sidebar jumps to any screen. **Show hotspots** (or H) shows the tap areas. The back button (or ←) goes back.
 
-The sibling `png/` and `splash/` folders hold the full-resolution screens and the splash package (Lottie, GIF, and frames) for implementation. The offline Lottie previews are:
+The sibling `png/` folders hold the full-resolution screens. The customer, rider, and vendor apps also have a `splash/` package (Lottie, GIF, and frames) for implementation. The offline Lottie previews are:
 
 - `customer-app-v2/splash/lottie/preview.html`
 - `rider-app/splash/preview.html`
 - `vendor-app/splash/preview.html`
-- `admin-web/splash/preview.html`
 
 ## Font licences
 

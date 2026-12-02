@@ -1,6 +1,6 @@
 # Haxel Super Admin — web UI
 
-In this repository the overview images are in `boards/`, the screen PNGs in `png/`, the Figma SVGs in `svg/`, the offline prototype in `prototype/`, and the opening-splash package in `splash/`. Open `prototype/index.html` in a browser. It loads `screens/{id}.jpg` and `splash-intro.mp4` from inside `prototype/`.
+In this repository the overview images are in `boards/`, the screen PNGs in `png/`, the Figma SVGs in `svg/`, and the offline prototype in `prototype/`. Open `prototype/index.html` in a browser. It starts on the sign-in screen and loads `screens/{id}.jpg` from inside `prototype/`.
 
 Desktop operations console for Haxel, designed in the same system as the customer, rider and vendor apps. Frames are **1440 × 900**. One **1024 × 768** tablet check of the overview is included.
 
@@ -63,10 +63,6 @@ Open `prototype/index.html` in a browser. Click the sidebar, rows and buttons to
 - **Zones:** East Legon, Osu, Spintex, Madina, Airport Residential, Labadi, and a paused Tema pilot — real Accra area names with example fees.
 - **Images** are the same AI-generated food set as the customer app. The rider portrait is the same art as the rider app.
 - **Documents and IDs** on KYC cards are fictional reference numbers, labelled example on the screens.
-
-
-## Opening splash
-The animated opening lives in `splash/`. Intro is 3.25 s at 60 fps plus a 2 s idle loop. The prototype plays `splash-intro.mp4` on the launch path, then continues into the first screen.
 
 ## Brand
 
